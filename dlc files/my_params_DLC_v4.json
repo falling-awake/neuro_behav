@@ -1,0 +1,11 @@
+{
+"InputYmlFile": "/home/mihaelag-boninlab/reward_visual-mihaela-2024-07-16/config.yaml",
+"shuffle":1,
+"trainingsetindex":0,
+"max_snapshots_to_keep":50,
+"displayiters":20,
+"saveiters":100,
+"maxiters":100000,
+"allow_growth":false,
+"keepdeconvweights":false
+}

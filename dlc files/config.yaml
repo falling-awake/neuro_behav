@@ -1,0 +1,74 @@
+# Project definitions (do not edit)
+Task: reward_visual
+scorer: mihaela
+date: Jul16
+
+# Project path (change when moving around)
+project_path: /home/mihaelag-boninlab/reward_visual-mihaela-2024-07-16
+
+# Annotation data set configuration (and individual video cropping parameters)
+video_sets:
+  /mnt/boninlab/boninlabwip2023/data/facecam/231211_MG022_smooth_monocular__no_cam_MG/2023-12-11_14-34-10.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2023/data/facecam/231212_MG022_smooth_monocular__no_cam_MG/2023-12-12_11-13-38.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2023/data/facecam/231213_MG022_smooth_monocular__no_cam_MG/2023-12-13_11-02-23.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2024/data/facecam/231220_MG024_smooth_monocular__no_cam_MG/2023-12-20_18-38-30.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2024/data/facecam/240111_MG024__no_cam_MG/2024-01-11_16-41-53.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2024/data/facecam/240220_MG025_rewardVisual__no_cam_MG/2024-02-20_15-57-39.mp4:
+    crop: 0, 1280, 0, 720
+  /mnt/boninlab/boninlabwip2024/data/facecam/240228_MG025_rewardVisual__no_cam_MG/2024-02-28_12-55-02.mp4:
+    crop: 0, 1280, 0, 720
+bodyparts:
+- left_paw
+- right_paw
+- nose
+- cheeck
+- chest
+- zaber
+- stim_on
+start: 0
+stop: 1
+numframes2pick: 100
+
+# Plotting configuration
+skeleton:
+- - left_paw
+- - right_paw
+  - nose
+  - cheeck
+  - chest
+  - zaber
+  - stim_on
+skeleton_color: black
+pcutoff: 0.1
+dotsize: 12
+alphavalue: 0.7
+colormap: jet
+
+# Training,Evaluation and Analysis configuration
+TrainingFraction:
+- 0.95
+iteration: 0
+resnet: 50
+snapshotindex: -1
+batch_size: 8
+
+# Cropping Parameters (for analysis and outlier frame detection)
+cropping: false
+#if cropping is true for analysis, then set the values here:
+x1: 0
+x2: 640
+y1: 277
+y2: 624
+
+# Refinement configuration (parameters from annotation dataset configuration also relevant in this stage)
+corner2move2:
+- 50
+- 50
+move2corner: true
+default_net_type: resnet_50
+default_augmenter: default
