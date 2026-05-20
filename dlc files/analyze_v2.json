@@ -1,0 +1,20 @@
+{
+"InputYmlFile": "/home/mihaelag-boninlab/reward_visual-mihaela-2024-07-16/config.yaml",
+"Videos": ["/mnt/boninlab/boninlabwip2024/data/facecam/240806_MG042_rewardTactile__no_cam_MG/2024-08-06_14-13-38.mp4"],
+"AnalyzeVideo": {
+"dynamic":[false,0.5,12],
+"save_as_csv": true,
+"trainingsetindex":0,
+"destfolder":null
+},
+"FilterPredictions": {
+"ARdegree":6,
+"MAdegree": 1.8
+},
+"CreateLabeledVideo": {
+"filtered": true
+},
+"PlotTrajectories": {
+"filtered": true
+}
+}
